@@ -352,7 +352,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(h
 $('yr').textContent=new Date().getFullYear();
 document.querySelectorAll('[data-plan]').forEach(a=>a.addEventListener('click',()=>{$('fpl').value=a.dataset.plan}));
 $('f').addEventListener('submit',async e=>{e.preventDefault();const b=e.target.querySelector('button');$('ok').style.display=$('err').style.display='none';b.disabled=true;b.textContent='Sending...';
- try{const r=await fetch('https://formsubmit.co/ajax/hello@domainforgehub.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'CraftedPage request: '+($('fb').value||$('fn').value),_template:'table',_captcha:'false',name:$('fn').value,email:$('fe').value,business:$('fb').value,plan:$('fpl').value,situation:$('ft').value,message:$('fm').value,_replyto:$('fe').value})});
+ try{const r=await fetch('https://formsubmit.co/ajax/hello@craftedpage.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'CraftedPage request: '+($('fb').value||$('fn').value),_template:'table',_captcha:'false',name:$('fn').value,email:$('fe').value,business:$('fb').value,plan:$('fpl').value,situation:$('ft').value,message:$('fm').value,_replyto:$('fe').value})});
   if(!r.ok)throw 0;$('ok').style.display='block';e.target.reset();b.textContent='Sent ✓'}catch(_){$('err').style.display='block';b.disabled=false;b.textContent='Send my request'}});
 }
 </script>
