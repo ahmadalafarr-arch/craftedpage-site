@@ -140,9 +140,9 @@ h1 mark{background:linear-gradient(transparent 60%,var(--sun) 60%);color:inherit
 
 <style>
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
-.why div{background:var(--soft);border-radius:18px;padding:28px;transition:transform .3s}
-.why div:hover{transform:translateY(-6px)}
-.why .n{font-size:40px;font-weight:800;color:var(--blue);line-height:1}
+.why>div{background:var(--soft);border-radius:18px;padding:28px;transition:transform .3s}
+.why>div:hover{transform:translateY(-6px)}
+.why .n{width:auto;height:auto;border-radius:0;background:none;display:block;padding:0;margin:0;font-size:30px;font-weight:800;color:var(--blue);line-height:1}@media(max-width:600px){.why .n{font-size:26px}}
 .why h3{font-size:19px;margin:12px 0 6px}.why p{color:var(--muted);font-size:15px}
 @media(max-width:900px){.why{grid-template-columns:minmax(0,1fr)}}
 </style>
